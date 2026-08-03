@@ -1,0 +1,25 @@
+# Arduino build files and binaries
+*.hex
+*.elf
+*.o
+*.a
+build/
+
+# Processing build and export directories
+applet/
+application.linux32/
+application.linux64/
+application.windows32/
+application.windows64/
+application.macosx/
+
+# Operating System files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# IDE & Editor configurations
+.vscode/
+.idea/
+*.swp
+*~
